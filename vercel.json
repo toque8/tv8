@@ -2,7 +2,5 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "other",
   "buildCommand": null,
-  "outputDirectory": ".",
-  "functions": {},
-  "regions": ["sin1"]
+  "outputDirectory": "."
 }
