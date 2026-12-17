@@ -80,25 +80,20 @@
 
     #screen {
       position: absolute;
-      top: 46%;
-      left: 45%;
-      transform: translate(-50%, -50%) translateX(2.3vw);
-      width: 86vmin;
-      height: 68vmin;
-      aspect-ratio: 4 / 3;
-      max-width: 80%;
-      max-height: 60%;
+      top: calc(44% - 29.625vmin);      
+      left: calc(45% - 43vmin + 2.3vw); 
+      width: 86vmin;                    
+      height: 59.25vmin;                
       z-index: 2;
       overflow: hidden;
     }
-
+    
     @media (max-width: 768px) {
       #screen {
-        width: 63vmin;
-        height: 48.75vmin;
-        top: 47.5%;
-        left: 45.5%;
-        transform: translate(-50%, -50%);
+        top: calc(47.5% - 24.375vmin);
+        left: calc(45.5% - 31.5vmin);
+        width: 63vmin;                  
+        height: 48.75vmin;              
       }
     }
 
